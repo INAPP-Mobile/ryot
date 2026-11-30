@@ -1,4 +1,4 @@
-FROM ignisda/ryot:v10.5.8
+FROM ignisda/ryot:v10.6.0
 
 EXPOSE 8000
 
